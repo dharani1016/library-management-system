@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+<h1 class="title">User Dashboard</h1>
+
+<div class="card">
+  <h3>Options</h3>
+
+  <div class="dashboard-buttons">
+    <button onclick="location.href='books.html'">📚 Available Books</button>
+    <button onclick="loadMyBorrowedBooks()">📖 Books Taken By Me</button>
+    <button onclick="location.href='chat.html'">💬 Group Chat</button>
+    <button onclick="logout()">🚪 Logout</button>
+  </div>
+</div>
+
+<!-- 🔴 THIS MUST EXIST -->
+<div id="content" class="card"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

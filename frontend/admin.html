@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+<h1 class="title">Admin Dashboard</h1>
+
+<div class="card">
+  <h3>Options</h3>
+
+ <div class="dashboard-buttons">
+  <button onclick="showAddBook()">📘 Add Books</button>
+  <button onclick="loadAdminBooks()">📚 Available Books</button>
+  <button onclick="loadUserCount()">👥 Number of Users</button>
+  <button onclick="loadBorrowed()">📖 Books Taken By Users</button>
+  <button onclick="loadRecentBorrowed()">🕒 User Borrowed Book Now</button>
+  <button onclick="location.href='chat.html'">💬 Group Chat</button>
+  <button onclick="showIssueBook()">📕 Issue Book to User</button>
+  <button onclick="logout()">🚪 Logout</button>
+</div>
+
+
+<div id="content" class="card"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

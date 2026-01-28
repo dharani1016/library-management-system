@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Group Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+<h1 class="title">Library Group Chat</h1>
+
+<div class="card">
+  <input id="username" placeholder="Enter your name">
+
+  <div id="chatBox"></div>
+
+  <input id="message" placeholder="Type a message">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<button class="back-btn" onclick="history.back()">⬅ Back</button>
+
+<script src="script.js"></script>
+<script>
+  setInterval(loadMessages, 2000);
+</script>
+
+</body>
+</html>
